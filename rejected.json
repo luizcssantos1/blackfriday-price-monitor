@@ -1,244 +1,187 @@
 [
   {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+inox+vendida+por+magalu",
+    "title": "Geladeira Side By Side Inox Vendida Por Magalu",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 4.521,91",
+      "R$ 475,99"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 5.748,75",
+      "R$ 574,88"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by",
+    "title": "Geladeira Side By em Promoção no Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 5.748,75",
+      "R$ 574,88"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira",
+    "title": "Geladeira em Promoção: Brastemp e Consul | Magalu",
+    "reason": "catalog_page",
+    "catalog": true,
+    "prices": [
+      "R$ 2.145,39"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+frost+free+side+by+side+220v",
+    "title": "Geladeira Frost Free Side By Side 220v - Magazine Luiza",
+    "reason": "brand_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 438,78",
+      "R$ 3.949,00"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side",
+    "title": "Geladeira Side by Side - Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 4.249,90",
+      "R$ 424,99"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+melhor+custo+beneficio",
+    "title": "geladeira side by side melhor custo beneficio - Magazine Luiza",
+    "reason": "voltage_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 5.699,00"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
     "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+220v",
     "title": "Geladeira side by side 220v com menor preço é no Buscapé",
     "reason": "price_outside_range_or_ambiguous",
     "catalog": true,
     "prices": [
-      "R$ 6.583,40",
-      "R$ 5.747,60",
-      "R$ 718,45",
-      "R$ 3.689,91",
-      "R$ 4.929,15",
-      "R$ 645,13",
-      "R$ 4.163,40",
-      "R$ 462,60",
-      "R$ 4.999,00"
+      "R$ 574,88",
+      "R$ 5.748,75"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.instagram.com/p/Da023gkEu92",
-    "title": "Fast Shop | A Geladeira Side by Side Midea 570L foi ...",
-    "reason": "no_non_installment_price",
+    "url": "https://www.facebook.com/magazineluiza301/videos/geladeira-gigante-no-magaluchapec%C3%B3-579litros-electrolux-side-by-side-18x-39900-n/770509374157723",
+    "title": "Geladeira Gigante no #magaluChapecó 579Litros Electrolux side by ...",
+    "reason": "voltage_missing",
     "catalog": false,
     "prices": [],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://site.fastshop.com.br/s?q=Geladeira+side+by+side",
-    "title": "Geladeira side by side",
-    "reason": "no_non_installment_price",
-    "catalog": true,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://site.fastshop.com.br/geladeira-side-by-side-570l-dispenser-agua-e-gelo-inverter-cor-inox-midea-114705/p",
-    "title": "Geladeira Side by Side 570L Dispenser Água e Gelo Inverter ...",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://compraseguraedescomplicada.com/melhor-geladeira-side-by-side",
-    "title": "Melhor Geladeira Side by Side: 5 Modelos Comparados em 2026",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.magazineluiza.com.br/busca/geladeira+by+side+220v",
-    "title": "Geladeira By Side 220v em Promoção no Magazine Luiza",
-    "reason": "no_non_installment_price",
-    "catalog": true,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.buscape.com.br/busca/geladeira+e+refrigerador+220v",
-    "title": "Geladeira e refrigerador 220v com menor preço é no Buscapé",
-    "reason": "price_outside_range_or_ambiguous",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+em+oferta",
+    "title": "Geladeira Side By Side Em Oferta em Promoção no Magazine Luiza",
+    "reason": "voltage_missing",
     "catalog": true,
     "prices": [
-      "R$ 2.699,10",
-      "R$ 275,90",
-      "R$ 2.334,21",
-      "R$ 5.894,10",
-      "R$ 602,50",
-      "R$ 4.199,00",
-      "R$ 285,10",
-      "R$ 3.670,62",
-      "R$ 394,69"
+      "R$ 4.749,05"
     ],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://shopee.com.br/list/Geladeira/220V",
-    "title": "Geladeira 220V em Oferta | Shopee 2026",
+    "url": "https://www.facebook.com/magazineluiza756/videos/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/2261215528083721",
+    "title": "AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU ...",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.facebook.com/magazineluiza756/posts/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/1611086161033784",
+    "title": "AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU ...",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.magazinevoce.com.br/magazinebaratoclube/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
+    "reason": "voltage_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 519,90"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.facebook.com/magazineluiza301/videos/s%C3%B3-amanh%C3%A3-mesmo-a-geladeira-electrolux-side-by-side-es40s-inox-chegou-com-uma-co/1000899638958918",
+    "title": "SÓ AMANHÃ MESMO! A Geladeira Electrolux Side By Side ES40S ...",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/geladeira-duplex/eletrodomesticos/s/ed/ref2",
+    "title": "Geladeira Duplex no Magalu | Preços, marcas e ofertas",
+    "reason": "brand_missing",
+    "catalog": true,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/geladeira-refrigerador/eletrodomesticos/s/ed/refr",
+    "title": "Geladeira: HQ, Midea, Electrolux | Magalu",
+    "reason": "model_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 1.511,86"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=uimFDGaKZCY",
+    "title": "Top 5 Melhores Geladeiras Side By Side Para Comprar em 2024 | Geladeira Side By Side",
     "reason": "brand_missing",
     "catalog": false,
     "prices": [],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.buscape.com.br/busca/geladeira+midea+220+v",
-    "title": "Geladeira midea 220 v com menor preço é no Buscapé",
-    "reason": "price_outside_range_or_ambiguous",
-    "catalog": true,
-    "prices": [
-      "R$ 2.834,58",
-      "R$ 2.249,10",
-      "R$ 229,90",
-      "R$ 2.699,10",
-      "R$ 2.760,43",
-      "R$ 5.160,57",
-      "R$ 554,90",
-      "R$ 2.699,00",
-      "R$ 284,11"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://empresas.fastshop.com.br/refrigerador-lg-side-by-side-509-litros-prata-220v-gc-b187pqam-199678/p",
-    "title": "Refrigerador LG Side By Side 509 Litros Prata 220V GC ...",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.magazineluiza.com.br/geladeira-refrigerador-side-by-side/eletrodomesticos/s/ed/grsb/voltagem---220v",
-    "title": "Geladeira Refrigerador Side By Side - Magazine Luiza",
-    "reason": "no_non_installment_price",
-    "catalog": true,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.buscape.com.br/busca/geladeira+inox+2portas",
-    "title": "Geladeira inox 2portas com menor preço é no Buscapé",
+    "url": "https://tavily.com/knowledge/company/GsWOf3QlX9fx",
+    "title": "Magalu",
     "reason": "brand_missing",
-    "catalog": true,
-    "prices": [
-      "R$ 16.271,89",
-      "R$ 8.813,89",
-      "R$ 13.785,89",
-      "R$ 17.740,89",
-      "R$ 21.582,89"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.amazon.com.br/geladeira-240-litros-220v/s?k=geladeira+240+litros+220v",
-    "title": "Amazon.com.br : geladeira 240 litros 220v",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": true,
-    "prices": [
-      "R$ 3.118,99",
-      "R$ 3.672,63",
-      "R$3.672,63",
-      "R$ 288,79",
-      "R$288,79",
-      "R$ 140,64",
-      "R$140,64",
-      "R$ 2.709,61",
-      "R$ 3.623,75",
-      "R$3.623,75",
-      "R$ 265,64",
-      "R$265,64",
-      "R$ 721,90",
-      "R$ 869,00",
-      "R$869,00",
-      "R$ 63,32",
-      "R$63,32"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.buscape.com.br/geladeira/side-by-side",
-    "title": "Geladeira Side by Side: Com o melhor preço | Buscapé",
-    "reason": "no_non_installment_price",
     "catalog": false,
     "prices": [],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://pesquiseicomprei.net.br/melhor-geladeira-side-by-side",
-    "title": "Qual a melhor geladeira side by side para comprar em 2026?",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.buscape.com.br/busca/geladeira+frost+free+310+220v",
-    "title": "Geladeira frost free 310 220v com menor preço é no Buscapé",
-    "reason": "catalog_page",
-    "catalog": true,
-    "prices": [
-      "R$ 4.607,10",
-      "R$ 470,94",
-      "R$ 3.799,05",
-      "R$ 399,90",
-      "R$ 4.199,00",
-      "R$ 3.989,00",
-      "R$ 369,35",
-      "R$ 2.699,10",
-      "R$ 275,90",
-      "R$ 2.334,21"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.zoom.com.br/busca/geladeira+side+by+side+midea++442l",
-    "title": "Geladeira side by side midea 442l com o menor preço | Zoom",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": true,
-    "prices": [
-      "R$ 3.824,15",
-      "R$ 500,51",
-      "R$ 481,73",
-      "R$ 5.645,99",
-      "R$ 7.975,08",
-      "R$ 886,12",
-      "R$ 3.999,00",
-      "R$ 420,95",
-      "R$ 4.499,10"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+442l++midea",
-    "title": "Geladeira side by side 442l midea com menor preço é no Buscapé",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": true,
-    "prices": [
-      "R$ 3.824,15",
-      "R$ 500,51",
-      "R$ 481,73",
-      "R$ 5.645,99",
-      "R$ 7.975,08",
-      "R$ 886,12",
-      "R$ 4.499,10",
-      "R$ 3.999,00",
-      "R$ 420,95"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.brastemp.com.br/eletrodomesticos/geladeira---refrigerador",
-    "title": "Geladeira: Modelos Frost Free, Inverse e muito mais | Brastemp",
+    "url": "https://www.instagram.com/reel/DYIj6TEDkR7",
+    "title": "Magazine luiza on Instagram: \"   SÓ AMANHÃ Se tu tava esperando ...",
     "reason": "model_missing",
     "catalog": false,
     "prices": [],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://tavily.com/knowledge/company/p6Q2Jqigkrd1",
-    "title": "Fast Shop S/A",
+    "url": "https://lista.mercadolivre.com.br/geladeira-side-by-side",
+    "title": "Segurança — Mercado Livre",
     "reason": "brand_missing",
     "catalog": false,
     "prices": [],
