@@ -1,205 +1,217 @@
 [
   {
-    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+220v+eletrolux",
-    "title": "geladeira side by side 220v eletrolux",
-    "reason": "brand_missing",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+inox+vendida+por+magalu",
+    "title": "Geladeira Side By Side Inox Vendida Por Magalu",
+    "reason": "other_brand",
     "catalog": true,
     "prices": [
-      "R$ 7.872,90",
-      "R$ 7.479,26",
-      "R$ 787,29",
-      "R$ 6.799,00"
+      "R$ 4.521,91",
+      "R$ 475,99"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://m.magazineluiza.com.br/busca/geladeiras+side+by+side+eletrolux+220v",
-    "title": "geladeiras side by side eletrolux 220v",
-    "reason": "brand_missing",
+    "url": "https://www.magazineluiza.com.br/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
+    "reason": "other_brand",
     "catalog": true,
     "prices": [
-      "R$ 169,75",
-      "R$ 322,52"
+      "R$ 5.748,75",
+      "R$ 574,88"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.amazon.com.br/side-by-electrolux/s?k=side+by+side+electrolux",
-    "title": "Side By Side Electrolux Na Amazon.com.br",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by",
+    "title": "Geladeira Side By em Promoção no Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 5.748,75",
+      "R$ 574,88"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+frost+free+side+by+side+220v",
+    "title": "Geladeira Frost Free Side By Side 220v - Magazine Luiza",
+    "reason": "brand_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 438,78",
+      "R$ 3.949,00"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/geladeira-refrigerador/eletrodomesticos/s/ed/refr",
+    "title": "Geladeira: HQ, Midea, Electrolux | Magalu",
     "reason": "price_outside_range_or_ambiguous",
     "catalog": true,
     "prices": [
-      "R$ 40,10"
+      "R$ 1.511,86",
+      "R$ 1.877,06",
+      "R$ 9.441,00",
+      "R$ 5.299,00"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+220v+electrolux",
-    "title": "Geladeira side by side 220v electrolux com menor preço é no Buscapé",
-    "reason": "no_non_installment_price",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side",
+    "title": "Geladeira Side by Side - Magazine Luiza",
+    "reason": "other_brand",
     "catalog": true,
-    "prices": [],
+    "prices": [
+      "R$ 4.249,90",
+      "R$ 424,99"
+    ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.amazon.com.br/comprar-parcelado-no-boleto-geladeira/s?k=comprar+parcelado+no+boleto+geladeira",
-    "title": "Amazon.com.br : comprar parcelado no boleto geladeira",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+melhor+custo+beneficio",
+    "title": "geladeira side by side melhor custo beneficio - Magazine Luiza",
+    "reason": "voltage_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 5.699,00"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.amazon.com.br/geladeira-side-by-220v/s?k=geladeira+side+by+side+220v",
+    "title": "Amazon.com.br : geladeira side by side 220v",
     "reason": "condition_or_voltage_conflict",
     "catalog": true,
-    "prices": [],
+    "prices": [
+      "R$ 4.256,10",
+      "R$ 4.729,00",
+      "R$4.729,00",
+      "R$ 394,08",
+      "R$394,08",
+      "R$ 3.118,99",
+      "R$ 3.672,63",
+      "R$3.672,63",
+      "R$ 3.498,99",
+      "R$ 3.887,77",
+      "R$3.887,77",
+      "R$ 323,98",
+      "R$323,98",
+      "R$ 190,90",
+      "R$ 3.999,00",
+      "R$ 5.051,61"
+    ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.olx.com.br/anuncios/geladeira-eletrolux-side-by-side",
-    "title": "\"geladeira eletrolux side by side\" - Geladeiras e Freezers no Brasil",
+    "url": "https://www.facebook.com/magazineluiza301/videos/s%C3%B3-amanh%C3%A3-mesmo-a-geladeira-electrolux-side-by-side-es40s-inox-chegou-com-uma-co/1000899638958918",
+    "title": "Magazine Luiza (Av. Getúlio Vargas, 760, Chapecó, SC, Brazil) on Facebook: \"🚨 SÓ AMANHÃ MESMO! 🚨 A Geladeira Electrolux Side By Side ES40S Inox chegou com uma condição IMPERDÍV…\"",
     "reason": "voltage_missing",
     "catalog": false,
     "prices": [
-      "R$ 266,67"
+      "R$ 4.599,00",
+      "R$ 229,00"
     ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DgOB-Nxp2Iu",
+    "title": "Transforme sua cozinha com o Refrigerador Side By ... - Instagram",
+    "reason": "brand_missing",
+    "catalog": false,
+    "prices": [],
     "voltage": "Não confirmada"
   },
   {
     "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+220v",
     "title": "Geladeira side by side 220v com menor preço é no Buscapé",
-    "reason": "no_non_installment_price",
+    "reason": "price_outside_range_or_ambiguous",
     "catalog": true,
-    "prices": [],
+    "prices": [
+      "R$ 574,88",
+      "R$ 5.748,75"
+    ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.zoom.com.br/busca/geladeira+electrolux+side+by+side",
-    "title": "Geladeira electrolux side by side com o menor preço | Zoom",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+em+oferta",
+    "title": "Geladeira Side By Side Em Oferta em Promoção no Magazine Luiza",
     "reason": "voltage_missing",
     "catalog": true,
     "prices": [
-      "R$ 619,56",
-      "R$ 499,87",
-      "R$ 233,28",
-      "R$ 471,38",
-      "R$ 471,48",
-      "R$ 528,24",
-      "R$ 563,27",
-      "R$ 854,10",
-      "R$ 377,69",
-      "R$ 555,50",
-      "R$ 1.511,55",
-      "R$ 683,61",
-      "R$ 540,50",
-      "R$ 643,62",
-      "R$ 464,90",
-      "R$ 841,21",
-      "R$ 261,85",
-      "R$ 5.499,00"
+      "R$ 4.749,05"
     ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.colombo.com.br/produto/Eletrodomesticos/Geladeira-Electrolux-431L-F-Free-Side-By-Side-Autosense-Inox-Look-ES40S",
-    "title": "Geladeira Electrolux 431L, F. Free, Side By Side, Inox Look, Bivolt - ES40S",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$5.637,46"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.casasbahia.com.br/geladeira-electrolux-side-by-side-220v/b",
-    "title": "Geladeira electrolux side by side 220v",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://lista.mercadolivre.com.br/refrigerador-side-by-side-electrolux",
-    "title": "Refrigerador Side By Side Electrolux",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.bemol.com.br/geladeira-electrolux-side-by-side-frost-free-431-litros-inox-es40s/p",
-    "title": "Geladeira Electrolux Side By Side Frost Free 431 Litros Inox ES40S",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 5.949,00"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.extra.com.br/geladeira-side-by-side/b",
-    "title": "Geladeira Side by Side Samsung, Electrolux, Consul, LG e mais ...",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 9.433,89",
-      "R$ 7.099,00",
-      "R$ 1.183,17",
-      "R$ 7.368,90"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.leroymerlin.com.br/geladeiras-eletrolux/tipo-de-geladeira/Side_by_Side",
-    "title": "Geladeiras Electrolux Side by Side - Vários modelos",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 8.939,00",
-      "R$ 9.509,57"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://loja.electrolux.com.br/eletrodomesticos/geladeiras---refrigeradores/geladeira-side-by-side",
-    "title": "Geladeira Side by Side: facilidade para a sua rotina | Electrolux",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.americanas.com.br/busca/geladeira-side-by-side-electrolux?offset=24&limit=24",
-    "title": "geladeira side by side electrolux",
+    "url": "https://www.magazinevoce.com.br/magazinebaratoclube/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
     "reason": "voltage_missing",
     "catalog": true,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.lojasguaibim.com.br/geladeira-electrolux-side-by-side-inverter-431l-es40s-autosense-inox-bivolt/p",
-    "title": "Geladeira Electrolux Side by Side Inverter 431L ES40S AutoSense Inox Bivolt",
-    "reason": "voltage_missing",
-    "catalog": false,
     "prices": [
-      "R$ 311,10"
+      "R$ 519,90"
     ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.lojasunilar.com.br/products/refrigerador-electrolux-624l-side-by-side-autosense-inverter-bivolt-inox-8121",
-    "title": "Refrigerador Electrolux 624L Side by Side AutoSense Inverter Bivolt In",
+    "url": "https://www.facebook.com/magazineluiza756/videos/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/2261215528083721",
+    "title": "Magazine Luiza (Praça Desembargador João Paes, 27 - Belo Jardim) on Facebook: \"🚨🔥 AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU CHEGOU! 🔥🚨 Minha gente, olha essa oportunidade de pa…\"",
     "reason": "voltage_missing",
     "catalog": false,
-    "prices": [],
+    "prices": [
+      "R$ 219,00",
+      "R$ 4.599,00",
+      "R$ 4.399,00"
+    ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.pontofrio.com.br/geladeira-side-by-side/b",
-    "title": "Geladeira side by side: Electrolux, Samsung e mais",
+    "url": "https://www.facebook.com/magazineluiza756/posts/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/1611086161033784",
+    "title": "Magazine Luiza (Praça Desembargador João Paes, 27 - Belo Jardim) on Facebook: \"🚨🔥 AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU CHEGOU! 🔥🚨 Minha gente, olha essa oportunidade de pa…\"",
     "reason": "voltage_missing",
     "catalog": false,
-    "prices": [],
+    "prices": [
+      "R$ 219,00",
+      "R$ 4.599,00",
+      "R$ 4.399,00"
+    ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://tavily.com/knowledge/company/ebdZGMgMOZQL",
-    "title": "Electrolux Group",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira",
+    "title": "Geladeira em Promoção: Brastemp e Consul | Magalu",
     "reason": "model_missing",
+    "catalog": true,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DYIj6TEDkR7",
+    "title": "Magazine luiza on Instagram: \"🚨 SÓ AMANHÃ 🚨 Se tu tava esperando a hora certa pra trocar de geladeira… É AGORA! 😱🔥 A Electrolux Fr…\"",
+    "reason": "model_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=uimFDGaKZCY",
+    "title": "Top 5 Melhores Geladeiras Side By Side Para Comprar em 2024 | Geladeira Side By Side",
+    "reason": "brand_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://tavily.com/knowledge/company/GsWOf3QlX9fx",
+    "title": "Magalu",
+    "reason": "brand_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://lista.mercadolivre.com.br/geladeira-side-by-side",
+    "title": "Segurança — Mercado Livre",
+    "reason": "brand_missing",
     "catalog": false,
     "prices": [],
     "voltage": "Não confirmada"
