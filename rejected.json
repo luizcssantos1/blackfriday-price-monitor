@@ -1,194 +1,320 @@
 [
   {
-    "url": "https://www.casasbahia.com.br/geladeira-lg-side-by-side-220v/b",
-    "title": "Geladeira lg side by side 220v",
-    "reason": "price_outside_range_or_ambiguous",
-    "catalog": false,
+    "url": "https://www.amazon.com.br/geladeira-by-side-220v/s?k=geladeira+by+side+220v",
+    "title": "Geladeira By Side 220v Na Amazon.com.br",
+    "reason": "model_missing",
+    "catalog": true,
+    "prices": [],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.ferreiracosta.com/pesquisa/geladeira-2-portas",
+    "title": "Resultados para geladeira-2-portas | Ferreira Costa",
+    "reason": "condition_or_voltage_conflict",
+    "catalog": true,
     "prices": [
-      "R$ 6.178,92",
-      "R$ 5.999,00",
-      "R$ 599,90"
+      "R$ 5.049,90",
+      "R$ 4.360,41",
+      "R$ 458,99",
+      "R$ 4.399,90",
+      "R$ 3.999,90",
+      "R$ 399,99",
+      "R$ 4.199,90",
+      "R$ 6.519,90",
+      "R$ 5.633,41",
+      "R$ 592,99",
+      "R$ 18.949,90",
+      "R$ 16.368,41",
+      "R$ 1.722,99",
+      "R$ 3.628,91",
+      "R$ 381,99",
+      "R$ 9.639,90",
+      "R$ 8.321,91",
+      "R$ 875,99",
+      "R$ 9.749,00",
+      "R$ 6.499,90",
+      "R$ 649,99"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.lojasunilar.com.br/products/refrigerador-lg-side-by-side-509l-inverter-inox-6514",
-    "title": "Refrigerador LG 519L Side By Side Inverter Inox 220V",
-    "reason": "price_outside_range_or_ambiguous",
-    "catalog": false,
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side",
+    "title": "Geladeira Side by Side: moderna, prática e cheia de estilo",
+    "reason": "brand_missing",
+    "catalog": true,
     "prices": [
-      "R$ 6.488,99"
+      "R$ 4.192,47",
+      "R$ 3.899,00",
+      "R$ 5.748,75"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.ferreiracosta.com/produto/462936/geladeira-refrigerador-lg-side-by-side-b187-frost-free-519l-2p-inverter-inox-220v-lg",
-    "title": "Geladeira/Refrigerador LG Side by Side B187 Frost Free 519L 2P Inverter Inox 220V - LG",
-    "reason": "price_outside_range_or_ambiguous",
+    "url": "https://www.americanas.com.br/eletrodomesticos/geladeira-e-refrigeradores/side-by-side",
+    "title": "Side by side: Promoção",
+    "reason": "other_brand",
     "catalog": false,
     "prices": [
-      "R$ 5.359,90"
+      "R$ 3.419,05",
+      "R$ 449,87"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.pontofrio.com.br/geladeira-lg-gc-b187pqa-side-by-side-519l-inox-look-frost-free-inverter/p/55071975",
-    "title": "Geladeira LG GC-B187PQA Side by Side 519L Inox Look Frost Free Inverter - 220V",
-    "reason": "price_outside_range_or_ambiguous",
-    "catalog": false,
+    "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+frost+free+220v",
+    "title": "Geladeira side by side frost free 220v",
+    "reason": "catalog_page",
+    "catalog": true,
     "prices": [
-      "R$ 6.314,79",
-      "R$ 6.202,90",
-      "R$ 9.433,89"
+      "R$ 4.929,15",
+      "R$ 645,13"
     ],
     "voltage": "220 V"
-  },
-  {
-    "url": "https://www.eradogeloarcondicionado.com.br/geladeira-side-by-side-lg-frost-free-inverter-519l-prata-220v",
-    "title": "Geladeira Side By Side LG Frost Free Inverter 519L Prata 220V | Era do Gelo",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [
-      "R$ 586,74"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://lista.mercadolivre.com.br/geladeira-side-by-side-lg",
-    "title": "Geladeira Side By Side Lg",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$894,40"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.amazon.com.br/LG-Geladeira-GC-L267KLQ-Inverter-Cooling/dp/B0H5T64KG7",
-    "title": "LG Geladeira Side by Side GC-L267KLQ 638L Inox Look Inverter Wi-Fi Bivolt com Door Cooling Plus e Hygiene Fresh Plus Frost Free 2 Portas",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 9.997,90",
-      "R$ 8.607,78"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.buscape.com.br/geladeira/lg/side-by-side",
-    "title": "Geladeira LG Side by Side: Com o melhor preço | Buscapé",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 8.499,00",
-      "R$ 4.229,10"
-    ],
-    "voltage": "Não confirmada"
   },
   {
     "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+220v",
     "title": "Geladeira side by side 220v com menor preço é no Buscapé",
-    "reason": "no_non_installment_price",
+    "reason": "price_outside_range_or_ambiguous",
     "catalog": true,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.lg.com/br/geladeiras/geladeiras-side-by-side/v257sqv2-xg7s",
-    "title": "Combo Geladeira Smart LG Inverter Side by Side InstaView 220V + Caixa de Som XBOOM XG7S | LG Brasil",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.lg.com/br/geladeiras/geladeiras-side-by-side/gc-b187pqam",
-    "title": "Geladeira Side by Side 519L 220V GC-B187PQAM",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.colombo.com.br/produto/Eletrodomesticos/Geladeira-Side-by-Side-LG-509-Litros-Frost-Free-Inverter-Prata-GC-B187PQAM",
-    "title": "Geladeira LG 519 Litros Frost Free, Side by Side, Inverter - GC-B187PQAM",
-    "reason": "voltage_missing",
-    "catalog": false,
     "prices": [
-      "R$ 5.169,00",
-      "R$6.336,17"
+      "R$ 574,88",
+      "R$ 5.748,75"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.amazon.com.br/geladeira-brastemp-500-litros/s?k=geladeira+brastemp+500+litros",
+    "title": "Amazon.com.br : geladeira brastemp 500 litros",
+    "reason": "voltage_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 4.429,00",
+      "R$4.429,00",
+      "R$ 339,72",
+      "R$339,72",
+      "R$ 379,90",
+      "R$ 3.969,00",
+      "R$ 4.410,00",
+      "R$4.410,00",
+      "R$ 3.498,99",
+      "R$ 3.887,77",
+      "R$3.887,77",
+      "R$ 323,98",
+      "R$323,98",
+      "R$ 190,90",
+      "R$ 2.974,90",
+      "R$ 3.499,90",
+      "R$3.499,90",
+      "R$ 291,65",
+      "R$291,65",
+      "R$ 184,54"
     ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.lg.com/br/geladeiras/geladeiras-side-by-side/gc-b187pqal",
-    "title": "Geladeira LG Side by Side 519 L - 220V Compressor Inverter GC-B187PQAM",
+    "url": "https://atacadaodoeletro.com.br/refrigeradores/side-by-side",
+    "title": "Side by Side - Atacadão do Eletro",
+    "reason": "other_brand",
+    "catalog": false,
+    "prices": [
+      "R$6.299,90",
+      "R$7.299,90"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://jacotei.com.br/geladeira-side-by-side",
+    "title": "Geladeira Side by Side na Black Friday 2026: compare preços",
+    "reason": "condition_or_voltage_conflict",
+    "catalog": false,
+    "prices": [
+      "R$ 6.704,38",
+      "R$ 4.999,00",
+      "R$ 6.699,00",
+      "R$ 5.795,00",
+      "R$ 5.160,22",
+      "R$ 3.885,62"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.amazon.com.br/geladeira-390-litros/s?k=geladeira+390+litros",
+    "title": "Amazon.com.br : geladeira 390 litros",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 2.709,61",
+      "R$ 3.623,75",
+      "R$3.623,75",
+      "R$ 265,64",
+      "R$265,64",
+      "R$ 3.172,39",
+      "R$ 4.248,75",
+      "R$4.248,75",
+      "R$ 311,01",
+      "R$311,01",
+      "R$ 3.253,70",
+      "R$ 4.640,00",
+      "R$4.640,00",
+      "R$ 3.118,99",
+      "R$ 3.672,63",
+      "R$3.672,63",
+      "R$ 288,79",
+      "R$288,79"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.samsung.com/br/refrigerators/side-by-side/rs5300t-large-capacity-602l-natural-gray-rs60t5200s9-bz",
+    "title": "Geladeira Side by Side RS60 Inox 220V 628L | Samsung Brasil",
     "reason": "no_non_installment_price",
     "catalog": false,
     "prices": [],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.magazineluiza.com.br/busca/geladeira+lg+by+side",
-    "title": "geladeira lg by side",
-    "reason": "voltage_missing",
+    "url": "https://www.carrefour.com.br/categoria/eletrodomesticos/geladeira",
+    "title": "Geladeira em ProGeladeiras Frost Free, Inox, Side by Side e mais - Carrefour: As melhores promoções para você economizar",
+    "reason": "condition_or_voltage_conflict",
     "catalog": true,
     "prices": [
-      "R$ 7.803,80",
-      "R$ 650,32"
+      "R$ 3.194,85",
+      "R$ 2.299,00",
+      "R$ 2.456,96",
+      "R$ 2.394,79",
+      "R$ 2.549,00",
+      "R$ 2.806,76",
+      "R$ 2.655,21",
+      "R$ 2.399,00",
+      "R$ 2.699,00",
+      "R$ 2.882,14",
+      "R$ 2.811,46",
+      "R$ 2.599,00",
+      "R$ 2.771,50",
+      "R$ 2.707,29"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.casasbahia.com.br/geladeira-side-by-side-family-samsung-de-02-portas-frost-free-585-litros-painel-eletronico-inox-e-preto-rs58t5561b1/p/1529778816",
+    "title": "Geladeira Side by Side Family Samsung de 02 Portas Frost Free, 585 Litros, Painel Eletrônico, Inox e Preto - RS58T5561B1 - 220V",
+    "reason": "no_non_installment_price",
+    "catalog": false,
+    "prices": [],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.colombo.com.br/produto/Eletrodomesticos/Refrigerador-Geladeira/Side-by-Side",
+    "title": "Geladeira Side by Side: Inox e Preta",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.olx.com.br/anuncios/geladeira-parcelada",
+    "title": "Compre e venda perto de você | OLX",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [
+      "R$266,33"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.multiloja.com.br/geladeira-midea-md-rs598fga-inverter-side-by-side-442l-16491/p",
+    "title": "Geladeira Midea MD-RS598FGA042 Inverter Side By Side 442L | Multiloja | Multiloja",
+    "reason": "condition_or_voltage_conflict",
+    "catalog": false,
+    "prices": [
+      "R$ 5.599,90",
+      "R$ 4.099,50",
+      "R$ 4.555,00",
+      "R$ 455,50",
+      "R$ 5.099,40",
+      "R$ 5.666,00",
+      "R$ 566,60",
+      "R$ 2.299,90",
+      "R$ 1.799,91",
+      "R$ 1.999,90",
+      "R$ 199,99",
+      "R$ 8.799,90"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.philco.com.br/refrigeracao/geladeiras",
+    "title": "Geladeiras Frost Free, Inox, Side By Side em até 10x Sem Juros - Loja Oficial Philco - Eletrodomésticos, Acessórios e Eletroportáteis",
+    "reason": "other_brand",
+    "catalog": false,
+    "prices": [
+      "R$5.499,90",
+      "R$4.399,90",
+      "R$439,99",
+      "R$11.079,90",
+      "R$6.649,90",
+      "R$664,99",
+      "R$4.319,90",
+      "R$3.999,90",
+      "R$399,99",
+      "R$3.359,90",
+      "R$335,99",
+      "R$5.209,90",
+      "R$4.099,90",
+      "R$409,99",
+      "R$6.589,90",
+      "R$4.489,90",
+      "R$448,99",
+      "R$4.909,90",
+      "R$3.849,90",
+      "R$384,99",
+      "R$5.389,90"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.casaevideo.com.br/eletrodomesticos/geladeira-refrigeradores-e-freezers",
+    "title": "Geladeira, Freezer e Refrigerador na Casa&Video",
+    "reason": "other_brand",
+    "catalog": false,
+    "prices": [
+      "R$ 4.939,90"
     ],
     "voltage": "Não confirmada"
   },
   {
     "url": "https://radarcasa.com.br/melhor-geladeira-side-by-side",
     "title": "Melhor geladeira side by side: as 7 melhores em 2026 - VereditoReal",
-    "reason": "condition_or_voltage_conflict",
+    "reason": "voltage_missing",
     "catalog": false,
     "prices": [
-      "R$ 8.999,00"
+      "R$ 5.299,00",
+      "R$ 5.160,22",
+      "R$ 5.113,22",
+      "R$ 600,00",
+      "R$ 3.989,00",
+      "R$ 5.499,90",
+      "R$ 4.265,19"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://promobit.com.br/promocoes/geladeiras/s",
+    "title": "Geladeira em Promoção | Frost Free, Inox, Inverter | Promobit",
+    "reason": "condition_or_voltage_conflict",
+    "catalog": true,
+    "prices": [
+      "R$ 5.749,00",
+      "R$3.559,20",
+      "R$ 14.599,00",
+      "R$14.525,26",
+      "R$ 15.499,00",
+      "R$14.599,00",
+      "R$2.279,00",
+      "R$ 5.299,00",
+      "R$4.548,00",
+      "R$3.399,80"
     ],
     "voltage": "220 V"
-  },
-  {
-    "url": "https://comparacompra.com.br/products/product/lg-geladeira-side-by-side-519l-com-compressor-inverter-gc-b187pqal",
-    "title": "LG Geladeira Side by Side 519L com Compressor Inverter - GC-B187PQAL",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 5.525,60"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.lg.com/br/geladeiras",
-    "title": "Geladeira LG no Esquenta Black Friday | Frost Free | LG Brasil",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.americanas.com.br/geladeira-refrigerador-lg-frost-free-side-by-side-prata-509l-gc-b187pqal-8368267/p",
-    "title": "Geladeira LG Side by Side Frost Free 509L",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.lg.com/br/geladeiras/geladeiras-side-by-side",
-    "title": "Geladeira Side by Side LG na Black Friday 2026 | Inox",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://tavily.com/knowledge/company/KqsB3DM4RWBb",
-    "title": "LG",
-    "reason": "model_missing",
-    "catalog": false,
-    "prices": [],
-    "voltage": "Não confirmada"
   }
 ]
