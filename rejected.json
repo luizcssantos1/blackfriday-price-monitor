@@ -1,75 +1,142 @@
 [
   {
-    "url": "https://www.amazon.com.br/geladeira-by-side-220v/s?k=geladeira+by+side+220v",
-    "title": "Geladeira By Side 220v Na Amazon.com.br",
-    "reason": "model_missing",
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+inox+vendida+por+magalu",
+    "title": "Geladeira Side By Side Inox Vendida Por Magalu",
+    "reason": "other_brand",
     "catalog": true,
+    "prices": [
+      "R$ 4.521,91",
+      "R$ 475,99"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magaluempresas.com.br/geladeira-side-by-side-philco-eco-inverter-prf535id-frost-free-smart-cooling-inox-434l-inox/p/dk8k2khd4c/ed/grsb?recommendation_id=7&ads_metadata=",
+    "title": "Geladeira Side By Side Philco Eco Inverter Prf535id Frost Free Smart Cooling Inox 434l Inox | Magalu Empresas | B2B e compras com CNPJ",
+    "reason": "other_brand",
+    "catalog": false,
     "prices": [],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.ferreiracosta.com/pesquisa/geladeira-2-portas",
-    "title": "Resultados para geladeira-2-portas | Ferreira Costa",
+    "url": "https://www.magazinevoce.com.br/magazinebaratoclube/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
     "reason": "condition_or_voltage_conflict",
     "catalog": true,
     "prices": [
-      "R$ 5.049,90",
-      "R$ 4.360,41",
-      "R$ 458,99",
-      "R$ 4.399,90",
-      "R$ 3.999,90",
-      "R$ 399,99",
-      "R$ 4.199,90",
-      "R$ 6.519,90",
-      "R$ 5.633,41",
-      "R$ 592,99",
-      "R$ 18.949,90",
-      "R$ 16.368,41",
-      "R$ 1.722,99",
-      "R$ 3.628,91",
-      "R$ 381,99",
-      "R$ 9.639,90",
-      "R$ 8.321,91",
-      "R$ 875,99",
-      "R$ 9.749,00",
-      "R$ 6.499,90",
-      "R$ 649,99"
+      "R$ 4.949,90",
+      "R$ 409,90",
+      "R$ 3.607,12",
+      "R$ 11.389,00",
+      "R$ 752,66",
+      "R$ 7.150,27",
+      "R$ 424,99",
+      "R$ 3.824,91",
+      "R$ 444,40",
+      "R$ 3.999,60",
+      "R$ 5.389,89",
+      "R$ 389,99",
+      "R$ 3.704,91",
+      "R$ 9.063,41",
+      "R$ 683,29",
+      "R$ 6.149,61"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeiras+side+by+side",
+    "title": "Geladeiras Side By Side em Promoção no Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 5.748,75",
+      "R$ 574,88"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by",
+    "title": "Geladeira Side By em Promoção no Magazine Luiza",
+    "reason": "other_brand",
+    "catalog": true,
+    "prices": [
+      "R$ 5.748,75",
+      "R$ 574,88"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+frost+free+side+by+side+220v",
+    "title": "Geladeira Frost Free Side By Side 220v - Magazine Luiza",
+    "reason": "brand_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 438,78",
+      "R$ 3.949,00"
     ],
     "voltage": "220 V"
   },
   {
     "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side",
-    "title": "Geladeira Side by Side: moderna, prática e cheia de estilo",
-    "reason": "brand_missing",
+    "title": "Geladeira Side by Side - Magazine Luiza",
+    "reason": "other_brand",
     "catalog": true,
     "prices": [
-      "R$ 4.192,47",
-      "R$ 3.899,00",
-      "R$ 5.748,75"
+      "R$ 5.748,75",
+      "R$ 574,88"
     ],
     "voltage": "220 V"
   },
   {
-    "url": "https://www.americanas.com.br/eletrodomesticos/geladeira-e-refrigeradores/side-by-side",
-    "title": "Side by side: Promoção",
-    "reason": "other_brand",
+    "url": "https://www.magazinevoce.com.br/magazinegeladeiracertifi/busca/geladeira%20inox%20220v",
+    "title": "Geladeira Inox 220v em Promoção no Magazine Luiza",
+    "reason": "price_outside_range_or_ambiguous",
+    "catalog": true,
+    "prices": [
+      "R$ 516,02",
+      "R$ 4.799,00",
+      "R$ 4.146,00",
+      "R$ 318,90",
+      "R$ 2.997,66",
+      "R$ 2.949,00",
+      "R$ 329,90",
+      "R$ 3.134,05",
+      "R$ 2.635,39",
+      "R$ 259,90",
+      "R$ 2.599,00",
+      "R$ 32,47",
+      "R$ 36.266,91"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+melhor+custo+beneficio",
+    "title": "geladeira side by side melhor custo beneficio - Magazine Luiza",
+    "reason": "voltage_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 5.699,00"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.facebook.com/magazineluiza301/videos/s%C3%B3-amanh%C3%A3-mesmo-a-geladeira-electrolux-side-by-side-es40s-inox-chegou-com-uma-co/1000899638958918",
+    "title": "Magazine Luiza (Av. Getúlio Vargas, 760, Chapecó, SC, Brazil) on Facebook: \"🚨 SÓ AMANHÃ MESMO! 🚨 A Geladeira Electrolux Side By Side ES40S Inox chegou com uma condição IMPERDÍV…\"",
+    "reason": "voltage_missing",
     "catalog": false,
     "prices": [
-      "R$ 3.419,05",
-      "R$ 449,87"
+      "R$ 4.599,00",
+      "R$ 229,00"
     ],
-    "voltage": "220 V"
+    "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+frost+free+220v",
-    "title": "Geladeira side by side frost free 220v",
-    "reason": "catalog_page",
-    "catalog": true,
-    "prices": [
-      "R$ 4.929,15",
-      "R$ 645,13"
-    ],
-    "voltage": "220 V"
+    "url": "https://www.instagram.com/reel/DgOB-Nxp2Iu",
+    "title": "Magazine Luiza Castanhal 1297 on Instagram: \"❄️ Transforme sua cozinha com o Refrigerador Side By Side Black das Blacks Magalu! Espaçoso, moderno…\"",
+    "reason": "brand_missing",
+    "catalog": false,
+    "prices": [],
+    "voltage": "Não confirmada"
   },
   {
     "url": "https://www.buscape.com.br/busca/geladeira+side+by+side+220v",
@@ -83,238 +150,82 @@
     "voltage": "220 V"
   },
   {
-    "url": "https://www.amazon.com.br/geladeira-brastemp-500-litros/s?k=geladeira+brastemp+500+litros",
-    "title": "Amazon.com.br : geladeira brastemp 500 litros",
+    "url": "https://www.magazinevoce.com.br/magazinegeladeiracertifi/busca/geladeira%20duas%20portas%20inox?filters=cor---inox%2Bseller---electrolux",
+    "title": "Geladeira Duas Portas Inox em Promoção no Magazine Luiza",
+    "reason": "model_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 15,72",
+      "R$ 99.999,99"
+    ],
+    "voltage": "220 V"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira+side+by+side+em+oferta",
+    "title": "Geladeira Side By Side Em Oferta em Promoção no Magazine Luiza",
     "reason": "voltage_missing",
     "catalog": true,
     "prices": [
-      "R$ 4.429,00",
-      "R$4.429,00",
-      "R$ 339,72",
-      "R$339,72",
-      "R$ 379,90",
-      "R$ 3.969,00",
-      "R$ 4.410,00",
-      "R$4.410,00",
-      "R$ 3.498,99",
-      "R$ 3.887,77",
-      "R$3.887,77",
-      "R$ 323,98",
-      "R$323,98",
-      "R$ 190,90",
-      "R$ 2.974,90",
-      "R$ 3.499,90",
-      "R$3.499,90",
-      "R$ 291,65",
-      "R$291,65",
-      "R$ 184,54"
+      "R$ 4.749,05"
     ],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://atacadaodoeletro.com.br/refrigeradores/side-by-side",
-    "title": "Side by Side - Atacadão do Eletro",
-    "reason": "other_brand",
-    "catalog": false,
-    "prices": [
-      "R$6.299,90",
-      "R$7.299,90"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://jacotei.com.br/geladeira-side-by-side",
-    "title": "Geladeira Side by Side na Black Friday 2026: compare preços",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": false,
-    "prices": [
-      "R$ 6.704,38",
-      "R$ 4.999,00",
-      "R$ 6.699,00",
-      "R$ 5.795,00",
-      "R$ 5.160,22",
-      "R$ 3.885,62"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.amazon.com.br/geladeira-390-litros/s?k=geladeira+390+litros",
-    "title": "Amazon.com.br : geladeira 390 litros",
-    "reason": "other_brand",
-    "catalog": true,
-    "prices": [
-      "R$ 2.709,61",
-      "R$ 3.623,75",
-      "R$3.623,75",
-      "R$ 265,64",
-      "R$265,64",
-      "R$ 3.172,39",
-      "R$ 4.248,75",
-      "R$4.248,75",
-      "R$ 311,01",
-      "R$311,01",
-      "R$ 3.253,70",
-      "R$ 4.640,00",
-      "R$4.640,00",
-      "R$ 3.118,99",
-      "R$ 3.672,63",
-      "R$3.672,63",
-      "R$ 288,79",
-      "R$288,79"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.samsung.com/br/refrigerators/side-by-side/rs5300t-large-capacity-602l-natural-gray-rs60t5200s9-bz",
-    "title": "Geladeira Side by Side RS60 Inox 220V 628L | Samsung Brasil",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.carrefour.com.br/categoria/eletrodomesticos/geladeira",
-    "title": "Geladeira em ProGeladeiras Frost Free, Inox, Side by Side e mais - Carrefour: As melhores promoções para você economizar",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": true,
-    "prices": [
-      "R$ 3.194,85",
-      "R$ 2.299,00",
-      "R$ 2.456,96",
-      "R$ 2.394,79",
-      "R$ 2.549,00",
-      "R$ 2.806,76",
-      "R$ 2.655,21",
-      "R$ 2.399,00",
-      "R$ 2.699,00",
-      "R$ 2.882,14",
-      "R$ 2.811,46",
-      "R$ 2.599,00",
-      "R$ 2.771,50",
-      "R$ 2.707,29"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.casasbahia.com.br/geladeira-side-by-side-family-samsung-de-02-portas-frost-free-585-litros-painel-eletronico-inox-e-preto-rs58t5561b1/p/1529778816",
-    "title": "Geladeira Side by Side Family Samsung de 02 Portas Frost Free, 585 Litros, Painel Eletrônico, Inox e Preto - RS58T5561B1 - 220V",
-    "reason": "no_non_installment_price",
-    "catalog": false,
-    "prices": [],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.colombo.com.br/produto/Eletrodomesticos/Refrigerador-Geladeira/Side-by-Side",
-    "title": "Geladeira Side by Side: Inox e Preta",
+    "url": "https://www.facebook.com/magazineluiza756/videos/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/2261215528083721",
+    "title": "Magazine Luiza (Praça Desembargador João Paes, 27 - Belo Jardim) on Facebook: \"🚨🔥 AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU CHEGOU! 🔥🚨 Minha gente, olha essa oportunidade de pa…\"",
     "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [
+      "R$ 219,00",
+      "R$ 4.599,00",
+      "R$ 4.399,00"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.facebook.com/magazineluiza756/posts/agora-ou-nunca-a-black-das-blacks-do-magalu-chegou-minha-gente-olha-essa-oportun/1611086161033784",
+    "title": "Magazine Luiza (Praça Desembargador João Paes, 27 - Belo Jardim) on Facebook: \"🚨🔥 AGORA OU NUNCA! A BLACK DAS BLACKS DO MAGALU CHEGOU! 🔥🚨 Minha gente, olha essa oportunidade de pa…\"",
+    "reason": "voltage_missing",
+    "catalog": false,
+    "prices": [
+      "R$ 219,00",
+      "R$ 4.599,00",
+      "R$ 4.399,00"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/busca/geladeira",
+    "title": "Geladeira em Promoção: Brastemp e Consul | Magalu",
+    "reason": "model_missing",
+    "catalog": true,
+    "prices": [],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.magazineluiza.com.br/geladeira-refrigerador/eletrodomesticos/s/ed/refr",
+    "title": "Geladeira: HQ, Midea, Electrolux | Magalu",
+    "reason": "model_missing",
+    "catalog": true,
+    "prices": [
+      "R$ 1.511,86"
+    ],
+    "voltage": "Não confirmada"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DYIj6TEDkR7",
+    "title": "Magazine luiza on Instagram: \"🚨 SÓ AMANHÃ 🚨 Se tu tava esperando a hora certa pra trocar de geladeira… É AGORA! 😱🔥 A Electrolux Fr…\"",
+    "reason": "model_missing",
     "catalog": false,
     "prices": [],
     "voltage": "Não confirmada"
   },
   {
-    "url": "https://www.olx.com.br/anuncios/geladeira-parcelada",
-    "title": "Compre e venda perto de você | OLX",
-    "reason": "voltage_missing",
+    "url": "https://www.youtube.com/watch?v=uimFDGaKZCY",
+    "title": "Top 5 Melhores Geladeiras Side By Side Para Comprar em 2024 | Geladeira Side By Side",
+    "reason": "brand_missing",
     "catalog": false,
-    "prices": [
-      "R$266,33"
-    ],
+    "prices": [],
     "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.multiloja.com.br/geladeira-midea-md-rs598fga-inverter-side-by-side-442l-16491/p",
-    "title": "Geladeira Midea MD-RS598FGA042 Inverter Side By Side 442L | Multiloja | Multiloja",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": false,
-    "prices": [
-      "R$ 5.599,90",
-      "R$ 4.099,50",
-      "R$ 4.555,00",
-      "R$ 455,50",
-      "R$ 5.099,40",
-      "R$ 5.666,00",
-      "R$ 566,60",
-      "R$ 2.299,90",
-      "R$ 1.799,91",
-      "R$ 1.999,90",
-      "R$ 199,99",
-      "R$ 8.799,90"
-    ],
-    "voltage": "220 V"
-  },
-  {
-    "url": "https://www.philco.com.br/refrigeracao/geladeiras",
-    "title": "Geladeiras Frost Free, Inox, Side By Side em até 10x Sem Juros - Loja Oficial Philco - Eletrodomésticos, Acessórios e Eletroportáteis",
-    "reason": "other_brand",
-    "catalog": false,
-    "prices": [
-      "R$5.499,90",
-      "R$4.399,90",
-      "R$439,99",
-      "R$11.079,90",
-      "R$6.649,90",
-      "R$664,99",
-      "R$4.319,90",
-      "R$3.999,90",
-      "R$399,99",
-      "R$3.359,90",
-      "R$335,99",
-      "R$5.209,90",
-      "R$4.099,90",
-      "R$409,99",
-      "R$6.589,90",
-      "R$4.489,90",
-      "R$448,99",
-      "R$4.909,90",
-      "R$3.849,90",
-      "R$384,99",
-      "R$5.389,90"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://www.casaevideo.com.br/eletrodomesticos/geladeira-refrigeradores-e-freezers",
-    "title": "Geladeira, Freezer e Refrigerador na Casa&Video",
-    "reason": "other_brand",
-    "catalog": false,
-    "prices": [
-      "R$ 4.939,90"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://radarcasa.com.br/melhor-geladeira-side-by-side",
-    "title": "Melhor geladeira side by side: as 7 melhores em 2026 - VereditoReal",
-    "reason": "voltage_missing",
-    "catalog": false,
-    "prices": [
-      "R$ 5.299,00",
-      "R$ 5.160,22",
-      "R$ 5.113,22",
-      "R$ 600,00",
-      "R$ 3.989,00",
-      "R$ 5.499,90",
-      "R$ 4.265,19"
-    ],
-    "voltage": "Não confirmada"
-  },
-  {
-    "url": "https://promobit.com.br/promocoes/geladeiras/s",
-    "title": "Geladeira em Promoção | Frost Free, Inox, Inverter | Promobit",
-    "reason": "condition_or_voltage_conflict",
-    "catalog": true,
-    "prices": [
-      "R$ 5.749,00",
-      "R$3.559,20",
-      "R$ 14.599,00",
-      "R$14.525,26",
-      "R$ 15.499,00",
-      "R$14.599,00",
-      "R$2.279,00",
-      "R$ 5.299,00",
-      "R$4.548,00",
-      "R$3.399,80"
-    ],
-    "voltage": "220 V"
   }
 ]
