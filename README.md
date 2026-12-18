@@ -1,23 +1,41 @@
 # Black Friday Price Monitor
 
-Python + GitHub Actions + SQLite + Telegram.
+**English** · [Português (Brasil)](README.pt-BR.md)
 
-## Português
-Monitora páginas de produtos cadastradas em `urls.json` (lista JSON de URLs autorizadas para consulta automatizada). Filtros: Side by Side, 220 V, até R$ 5.000 sem frete, Electrolux, Midea, LG, Samsung e Brastemp. Exige JSON-LD compatível e estoque informado. Confirme condição, vendedor e frete para Brasília antes da compra. Descobre candidatos pela API oficial Tavily, uma consulta básica por hora (até 744 por mês). Configure TAVILY_API_KEY como secret, usando somente o plano gratuito. candidates.json contém preços indicativos, não ofertas verificadas; confirme estoque, condição, frete e variante. Apenas URLs autorizadas cadastradas manualmente em urls.json são consultadas diretamente. O histórico começa na primeira execução.
+![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![SQLite](https://img.shields.io/badge/storage-SQLite-003B57) ![Schedule](https://img.shields.io/badge/schedule-paused-lightgrey) [![Monitor](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml/badge.svg)](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml)
 
-Em Settings > Secrets and variables > Actions, configure TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID após criar um bot no BotFather e iniciar conversa com ele. Não publique credenciais. Em Actions > Monitor de geladeiras > Run workflow, execute manualmente. O cron roda aproximadamente a cada 5 minutos, sujeito a atrasos. O workflow precisa de permissão de escrita para persistir prices.db. Desative após a compra.
+Python automation for discovering and tracking candidate refrigerator offers, with SQLite history and Telegram notifications.
 
-## English
-Tracks registered product URLs with compatible JSON-LD and explicit 220 V, Side by Side, in-stock offers up to BRL 5,000 before shipping. Allowed brands: Electrolux, Midea, LG, Samsung and Brastemp. Candidate discovery uses the official Tavily API once per hour. Configure TAVILY_API_KEY on the free plan. candidates.json contains unverified leads; only authorized URLs explicitly registered in urls.json are fetched directly. Verify condition, seller and shipping before purchasing.
+**Status:** scheduled runs are paused. Manual workflow dispatch remains configured.
 
-Add authorized product URLs to urls.json. Configure TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID as repository Actions secrets. Run the workflow manually or use its approximate 5-minute schedule. Repository write permission is required to persist SQLite history.
+## Features
+- Side-by-side refrigerators, explicit 220 V, total price up to BRL 5,000 before shipping.
+- Allowed brands: Electrolux, Midea, LG, Samsung and Brastemp.
+- Tavily candidate discovery with hourly/monthly quota protection and alternating searches.
+- Direct monitoring only of authorized URLs listed in `urls.json`, with compatible JSON-LD and explicit in-stock availability.
+- SQLite history, accepted/rejected candidate records, Telegram alerts and health report.
 
-## Local
+## Setup
+Use Python 3.12. Install dependencies with `pip install -r requirements.txt`. Register authorized product URLs in `urls.json`. Set environment variables locally or Actions secrets: `TAVILY_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`. Never commit secrets. Confirm provider quotas before enabling discovery.
+
+## Run locally
 ```sh
-pip install -r requirements.txt
-python -m unittest -v test_discovery
+python -m unittest -v test_discovery test_telegram
 python discovery.py
 python monitor.py
 ```
 
-Preferência: pagamento parcelado no cartão, com preço total de até R$ 5.000. Confirme juros, número de parcelas e frete na loja; valores isolados de parcelas não são preços totais.
+## CI/CD and data
+[Monitor de geladeiras](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml) runs manually, executes tests, discovers candidates, monitors registered URLs and sends a health report. Write permission is used to persist `prices.db`, `candidates.json` and `rejected.json`. No current coverage or passing-test count is claimed.
+
+## Limitations
+Candidates are not verified offers. Confirm product model, seller, condition, stock, voltage, shipping to Brasília and total installment price before purchase. Monthly quota and provider policies apply. Direct access requires authorization; do not bypass access controls.
+
+## Roadmap
+- [ ] Standalone CI tests without external requests
+- [ ] Coverage reporting
+- [ ] Improved product and installment validation
+- [ ] Historical price dashboard
+
+## License
+No license file was found; reuse rights are not specified.
