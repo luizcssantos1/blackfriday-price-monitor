@@ -1,5 +1,7 @@
 # Black Friday Price Monitor
 
+**[Manual operacional / Operations handbook](docs/OPERATIONS.md)** — contas, responsabilidades, processos, execução, validação e recuperação.
+
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![SQLite](https://img.shields.io/badge/storage-SQLite-003B57) ![Schedule](https://img.shields.io/badge/schedule-paused-lightgrey) [![Monitor](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml/badge.svg)](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml)
