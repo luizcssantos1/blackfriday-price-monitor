@@ -6,7 +6,7 @@
 
 Automação Python para descobrir e monitorar possíveis ofertas de geladeiras, com histórico SQLite e notificações no Telegram.
 
-**Status:** agendamento pausado. A execução manual permanece configurada.
+**Status:** jobs pausados, inclusive em disparo manual. O workflow foi preservado, mas seu job é bloqueado incondicionalmente.
 
 ## Funcionalidades
 - Geladeiras Side by Side, 220 V explícito e preço total até R$ 5.000 sem frete.
@@ -26,7 +26,7 @@ python monitor.py
 ```
 
 ## CI/CD e dados
-O workflow [Monitor de geladeiras](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml) é manual, executa testes, descoberta, monitoramento e relatório de saúde. A permissão de escrita permite persistir `prices.db`, `candidates.json` e `rejected.json`. Não há métricas atuais de cobertura ou quantidade de testes aprovados confirmadas.
+O workflow [Monitor de geladeiras](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml) quando reativado e disparado manualmente, executa testes, descoberta, monitoramento e relatório de saúde. A permissão de escrita permite persistir `prices.db`, `candidates.json` e `rejected.json`. Não há métricas atuais de cobertura ou quantidade de testes aprovados confirmadas.
 
 ## Limitações
 Candidatos não são ofertas verificadas. Confirme modelo, vendedor, condição, estoque, tensão, frete para Brasília e preço total parcelado. Respeite cotas e políticas dos provedores. Não contorne restrições de acesso.

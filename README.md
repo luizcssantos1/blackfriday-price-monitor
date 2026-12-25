@@ -8,7 +8,7 @@
 
 Python automation for discovering and tracking candidate refrigerator offers, with SQLite history and Telegram notifications.
 
-**Status:** scheduled runs are paused. Manual workflow dispatch remains configured.
+**Status:** all monitor jobs are paused (including manual dispatch). The workflow is retained for recovery, but its job is unconditionally skipped.
 
 ## Features
 - Side-by-side refrigerators, explicit 220 V, total price up to BRL 5,000 before shipping.
@@ -28,7 +28,7 @@ python monitor.py
 ```
 
 ## CI/CD and data
-[Monitor de geladeiras](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml) runs manually, executes tests, discovers candidates, monitors registered URLs and sends a health report. Write permission is used to persist `prices.db`, `candidates.json` and `rejected.json`. No current coverage or passing-test count is claimed.
+[Monitor de geladeiras](https://github.com/luizcssantos1/blackfriday-price-monitor/actions/workflows/monitor.yml) when re-enabled and manually dispatched, executes tests, discovers candidates, monitors registered URLs and sends a health report. Write permission is used to persist `prices.db`, `candidates.json` and `rejected.json`. No current coverage or passing-test count is claimed.
 
 ## Limitations
 Candidates are not verified offers. Confirm product model, seller, condition, stock, voltage, shipping to Brasília and total installment price before purchase. Monthly quota and provider policies apply. Direct access requires authorization; do not bypass access controls.
